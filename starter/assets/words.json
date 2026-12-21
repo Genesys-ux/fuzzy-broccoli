@@ -1,0 +1,97 @@
+{
+  "script": "Kapten nekat menelan rum saat pedang krunya menempel tepat di bawah dagu",
+  "language": "id-ID",
+  "voice": "id-ID-ArdiNeural",
+  "rate": "+2%",
+  "wpm": 180.0,
+  "fps": 30,
+  "durationFrames": 120,
+  "impactFrame": 42,
+  "stingerCutFrame": 117,
+  "words": [
+    {
+      "word": "Kapten",
+      "start": 0.1,
+      "end": 0.455,
+      "f0": 3,
+      "f1": 14
+    },
+    {
+      "word": "nekat",
+      "start": 0.455,
+      "end": 0.712,
+      "f0": 14,
+      "f1": 21
+    },
+    {
+      "word": "menelan",
+      "start": 0.712,
+      "end": 1.031,
+      "f0": 21,
+      "f1": 31
+    },
+    {
+      "word": "rum",
+      "start": 1.031,
+      "end": 1.215,
+      "f0": 31,
+      "f1": 36
+    },
+    {
+      "word": "saat",
+      "start": 1.215,
+      "end": 1.448,
+      "f0": 36,
+      "f1": 43
+    },
+    {
+      "word": "pedang",
+      "start": 1.448,
+      "end": 1.68,
+      "f0": 43,
+      "f1": 50
+    },
+    {
+      "word": "krunya",
+      "start": 1.68,
+      "end": 1.95,
+      "f0": 50,
+      "f1": 58
+    },
+    {
+      "word": "menempel",
+      "start": 1.95,
+      "end": 2.293,
+      "f0": 58,
+      "f1": 69
+    },
+    {
+      "word": "tepat",
+      "start": 2.293,
+      "end": 2.612,
+      "f0": 69,
+      "f1": 78
+    },
+    {
+      "word": "di",
+      "start": 2.612,
+      "end": 2.698,
+      "f0": 78,
+      "f1": 81
+    },
+    {
+      "word": "bawah",
+      "start": 2.698,
+      "end": 2.955,
+      "f0": 81,
+      "f1": 89
+    },
+    {
+      "word": "dagu",
+      "start": 2.955,
+      "end": 3.445,
+      "f0": 89,
+      "f1": 103
+    }
+  ]
+}

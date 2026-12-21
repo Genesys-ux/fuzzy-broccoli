@@ -1,0 +1,76 @@
+{
+  "count": 14,
+  "perSecond": 3.5,
+  "events": [
+    {
+      "frame": 0,
+      "time": 0.0,
+      "sfx": "wood_deck_creak"
+    },
+    {
+      "frame": 8,
+      "time": 0.267,
+      "sfx": "rum_liquid_glug_1"
+    },
+    {
+      "frame": 19,
+      "time": 0.633,
+      "sfx": "rum_liquid_glug_2"
+    },
+    {
+      "frame": 31,
+      "time": 1.033,
+      "sfx": "hilt_grip_ready"
+    },
+    {
+      "frame": 36,
+      "time": 1.2,
+      "sfx": "katana_draw_scrape"
+    },
+    {
+      "frame": 39,
+      "time": 1.3,
+      "sfx": "katana_slash_whoosh"
+    },
+    {
+      "frame": 42,
+      "time": 1.4,
+      "sfx": "katana_halt_shing_impact"
+    },
+    {
+      "frame": 58,
+      "time": 1.933,
+      "sfx": "blade_chin_shimmer"
+    },
+    {
+      "frame": 68,
+      "time": 2.267,
+      "sfx": "captain_heavy_gulp"
+    },
+    {
+      "frame": 68,
+      "time": 2.267,
+      "sfx": "sub_bass_hit"
+    },
+    {
+      "frame": 71,
+      "time": 2.367,
+      "sfx": "tension_riser_climb"
+    },
+    {
+      "frame": 86,
+      "time": 2.867,
+      "sfx": "side_eye_tension_tick"
+    },
+    {
+      "frame": 108,
+      "time": 3.6,
+      "sfx": "blade_glint_shimmer"
+    },
+    {
+      "frame": 117,
+      "time": 3.9,
+      "sfx": "stinger_cut_silence"
+    }
+  ]
+}

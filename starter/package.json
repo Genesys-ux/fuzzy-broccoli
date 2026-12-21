@@ -1,0 +1,30 @@
+{
+  "name": "ricksclips-style-starter",
+  "private": true,
+  "version": "1.0.0",
+  "scripts": {
+    "studio": "remotion studio src/index.ts",
+    "render": "remotion render src/index.ts Hook out/hook.mp4",
+    "preview": "remotion render src/index.ts Hook out/hook_half.mp4 --scale=0.5",
+    "collisions": "tsx checks/collisions.ts",
+    "contacts": "tsx checks/rig_contacts.ts",
+    "export-direction": "tsx scripts/export_direction.ts"
+  },
+  "dependencies": {
+    "@react-three/fiber": "8.17.10",
+    "@remotion/cli": "4.0.539",
+    "@remotion/three": "4.0.539",
+    "react": "18.3.1",
+    "react-dom": "18.3.1",
+    "remotion": "4.0.539",
+    "three": "0.169.0",
+    "zod": "4.5.4"
+  },
+  "devDependencies": {
+    "@napi-rs/canvas": "1.2.1",
+    "@types/react": "18.3.12",
+    "@types/three": "0.169.0",
+    "tsx": "4.19.2",
+    "typescript": "5.6.3"
+  }
+}

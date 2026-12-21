@@ -1,0 +1,143 @@
+name: Render Full Animation (1080x1920)
+
+on:
+  push:
+    branches:
+      - main
+  workflow_dispatch:
+    inputs:
+      rebuild_audio:
+        description: "Re-synthesize Bahasa Indonesia VO + SFX (edge-tts) before rendering"
+        required: false
+        default: false
+        type: boolean
+      concurrency:
+        description: "Remotion render concurrency (1-4)"
+        required: false
+        default: "2"
+        type: string
+
+permissions:
+  contents: read
+
+jobs:
+  render-hook:
+    name: Render 1080x1920 Master & Run QA Gates
+    runs-on: ubuntu-latest
+    env:
+      REMOTION_GL: swangle
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js 22
+        uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+          cache: "npm"
+          cache-dependency-path: "starter/package-lock.json"
+
+      - name: Setup Python 3.11
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Install FFmpeg, Headless Chrome WebGL libs & Python QA deps
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y --no-install-recommends \
+            ffmpeg \
+            libnss3 \
+            libdbus-1-3 \
+            libatk1.0-0 \
+            libgbm1 \
+            libxrandr2 \
+            libxkbcommon0 \
+            libxfixes3 \
+            libxcomposite1 \
+            libxdamage1 \
+            libatk-bridge2.0-0 \
+            libpango-1.0-0 \
+            libcairo2 \
+            libcups2 \
+            libegl1 \
+            libgles2 \
+            mesa-utils
+          sudo apt-get install -y --no-install-recommends libasound2t64 || sudo apt-get install -y --no-install-recommends libasound2
+          python -m pip install --upgrade pip
+          pip install opencv-python-headless numpy
+
+      - name: Install Node dependencies & Chromium browser
+        working-directory: starter
+        run: |
+          npm ci
+          npx remotion browser ensure
+
+      - name: Optional — Rebuild Bahasa Indonesia VO & SFX mix
+        if: ${{ inputs.rebuild_audio == true }}
+        run: |
+          pip install edge-tts
+          python starter/scripts/build_audio.py
+
+      - name: Run headless 3D collision, planted-foot IK & Blender export gates
+        working-directory: starter
+        run: |
+          npm run collisions
+          npm run contacts
+          npm run export-direction
+
+      - name: Render 15-joint IK skeleton debug frame (f42) & full-HD 1080x1920 master
+        working-directory: starter
+        run: |
+          mkdir -p out
+          npx remotion still src/index.ts Hook out/rig_skeleton_debug.png \
+            --frame=42 \
+            --gl=swangle \
+            --props='{"bodyTurn":0,"lampX":-1.5,"cameraAngle":0,"skeleton":true}'
+          npx remotion render src/index.ts Hook out/hook.mp4 \
+            --gl=swangle \
+            --concurrency=${{ inputs.concurrency || '2' }}
+
+      - name: Run automated camera, motion & non-black WebGL luma QA
+        working-directory: starter
+        run: |
+          python ../checks/smooth_camera.py out/hook.mp4
+          python ../checks/still_frame.py out/hook.mp4
+          python - <<'PY'
+          import cv2, numpy as np, sys
+          cap = cv2.VideoCapture("out/hook.mp4")
+          lumas = []
+          while True:
+              ok, fr = cap.read()
+              if not ok:
+                  break
+              lumas.append(float(cv2.cvtColor(fr, cv2.COLOR_BGR2GRAY).mean()))
+          cap.release()
+          mean_luma = float(np.mean(lumas)) if lumas else 0.0
+          print(f"Rendered {len(lumas)} frames | Mean Luma = {mean_luma:.1f}/255 (min {min(lumas):.1f}, max {max(lumas):.1f})")
+          if len(lumas) != 120 or mean_luma < 90.0 or mean_luma > 140.0:
+              sys.exit(f"FAIL: unexpected frame count ({len(lumas)}) or mean luma ({mean_luma:.1f}/255)")
+          PY
+
+      - name: Write job summary
+        run: |
+          SIZE=$(du -h starter/out/hook.mp4 | cut -f1)
+          {
+            echo "## Full-HD Animation Render Complete"
+            echo "- **Output**: \`starter/out/hook.mp4\` (\`1080x1920\`, \`30 fps\`, \`120 frames\`, \`$SIZE\`)"
+            echo "- **Skeleton Debug Still**: \`starter/out/rig_skeleton_debug.png\` (\`f42\`)"
+            echo "- **Automated Gates**: \`collisions.ts\`, \`rig_contacts.ts\`, \`smooth_camera.py\`, \`still_frame.py\`, and non-black WebGL luma verification all **PASSED**"
+          } >> "$GITHUB_STEP_SUMMARY"
+
+      - name: Upload rendered video & QA artifacts
+        uses: actions/upload-artifact@v4
+        with:
+          name: hook-1080p-render
+          path: |
+            starter/out/hook.mp4
+            starter/out/rig_skeleton_debug.png
+            blender/direction.json
+            starter/assets/words.json
+            starter/assets/sfx.json
+          retention-days: 30

@@ -1,0 +1,13 @@
+# Dependencies & build caches
+node_modules/
+starter/node_modules/
+starter/.remotion/
+
+# Rendered outputs (generated fresh by GitHub Actions or local npm run render)
+starter/out/
+
+# Python & OS junk
+__pycache__/
+*.pyc
+.DS_Store
+Thumbs.db
