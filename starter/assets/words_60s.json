@@ -1,0 +1,1298 @@
+{
+  "title": "Rahasia Rum & Air Busuk — 60s Full Pirate Short",
+  "language": "id-ID",
+  "voice": "id-ID-ArdiNeural",
+  "rate": "+3%",
+  "fps": 30,
+  "durationFrames": 1800,
+  "durationSec": 60.0,
+  "spokenEndSec": 59.247,
+  "wordCount": 153,
+  "wpm": 154.9,
+  "impactFrame": 42,
+  "stingerCutFrame": 117,
+  "segments": {
+    "step1_hook": {
+      "start": 0.0,
+      "end": 3.412,
+      "f0": 0,
+      "f1": 102,
+      "words": 12
+    },
+    "step2_context": {
+      "start": 4.05,
+      "end": 11.272,
+      "f0": 122,
+      "f1": 338,
+      "words": 19
+    },
+    "step3_mockery": {
+      "start": 11.412,
+      "end": 18.502,
+      "f0": 342,
+      "f1": 555,
+      "words": 17
+    },
+    "step4_reply": {
+      "start": 18.642,
+      "end": 26.384,
+      "f0": 559,
+      "f1": 792,
+      "words": 17
+    },
+    "step5_ticking": {
+      "start": 26.544,
+      "end": 34.345,
+      "f0": 796,
+      "f1": 1030,
+      "words": 19
+    },
+    "step6_disaster": {
+      "start": 34.525,
+      "end": 44.879,
+      "f0": 1036,
+      "f1": 1346,
+      "words": 24
+    },
+    "step7_science": {
+      "start": 45.039,
+      "end": 55.787,
+      "f0": 1351,
+      "f1": 1674,
+      "words": 35
+    },
+    "step8_loop": {
+      "start": 55.927,
+      "end": 59.247,
+      "f0": 1678,
+      "f1": 1777,
+      "words": 10
+    }
+  },
+  "words": [
+    {
+      "word": "Kapten",
+      "start": 0.099,
+      "end": 0.451,
+      "f0": 3,
+      "f1": 14,
+      "segment": "step1_hook"
+    },
+    {
+      "word": "nekat",
+      "start": 0.451,
+      "end": 0.706,
+      "f0": 14,
+      "f1": 21,
+      "segment": "step1_hook"
+    },
+    {
+      "word": "menelan",
+      "start": 0.706,
+      "end": 1.022,
+      "f0": 21,
+      "f1": 31,
+      "segment": "step1_hook"
+    },
+    {
+      "word": "rum",
+      "start": 1.022,
+      "end": 1.204,
+      "f0": 31,
+      "f1": 36,
+      "segment": "step1_hook"
+    },
+    {
+      "word": "saat",
+      "start": 1.204,
+      "end": 1.434,
+      "f0": 36,
+      "f1": 43,
+      "segment": "step1_hook"
+    },
+    {
+      "word": "pedang",
+      "start": 1.434,
+      "end": 1.665,
+      "f0": 43,
+      "f1": 50,
+      "segment": "step1_hook"
+    },
+    {
+      "word": "krunya",
+      "start": 1.665,
+      "end": 1.932,
+      "f0": 50,
+      "f1": 58,
+      "segment": "step1_hook"
+    },
+    {
+      "word": "menempel",
+      "start": 1.932,
+      "end": 2.272,
+      "f0": 58,
+      "f1": 68,
+      "segment": "step1_hook"
+    },
+    {
+      "word": "tepat",
+      "start": 2.272,
+      "end": 2.587,
+      "f0": 68,
+      "f1": 78,
+      "segment": "step1_hook"
+    },
+    {
+      "word": "di",
+      "start": 2.587,
+      "end": 2.672,
+      "f0": 78,
+      "f1": 80,
+      "segment": "step1_hook"
+    },
+    {
+      "word": "bawah",
+      "start": 2.672,
+      "end": 2.927,
+      "f0": 80,
+      "f1": 88,
+      "segment": "step1_hook"
+    },
+    {
+      "word": "dagu",
+      "start": 2.927,
+      "end": 3.412,
+      "f0": 88,
+      "f1": 102,
+      "segment": "step1_hook"
+    },
+    {
+      "word": "Abad",
+      "start": 4.149,
+      "end": 4.453,
+      "f0": 124,
+      "f1": 134,
+      "segment": "step2_context"
+    },
+    {
+      "word": "tujuh",
+      "start": 4.453,
+      "end": 4.695,
+      "f0": 134,
+      "f1": 141,
+      "segment": "step2_context"
+    },
+    {
+      "word": "belas",
+      "start": 4.695,
+      "end": 5.157,
+      "f0": 141,
+      "f1": 155,
+      "segment": "step2_context"
+    },
+    {
+      "word": "stok",
+      "start": 5.387,
+      "end": 5.654,
+      "f0": 162,
+      "f1": 170,
+      "segment": "step2_context"
+    },
+    {
+      "word": "air",
+      "start": 5.654,
+      "end": 5.921,
+      "f0": 170,
+      "f1": 178,
+      "segment": "step2_context"
+    },
+    {
+      "word": "kapal",
+      "start": 5.921,
+      "end": 6.188,
+      "f0": 178,
+      "f1": 186,
+      "segment": "step2_context"
+    },
+    {
+      "word": "menipis",
+      "start": 6.188,
+      "end": 6.795,
+      "f0": 186,
+      "f1": 204,
+      "segment": "step2_context"
+    },
+    {
+      "word": "Namun",
+      "start": 7.607,
+      "end": 7.971,
+      "f0": 228,
+      "f1": 239,
+      "segment": "step2_context"
+    },
+    {
+      "word": "Kapten",
+      "start": 7.971,
+      "end": 8.286,
+      "f0": 239,
+      "f1": 249,
+      "segment": "step2_context"
+    },
+    {
+      "word": "justru",
+      "start": 8.286,
+      "end": 8.614,
+      "f0": 249,
+      "f1": 258,
+      "segment": "step2_context"
+    },
+    {
+      "word": "membuang",
+      "start": 8.614,
+      "end": 8.917,
+      "f0": 258,
+      "f1": 268,
+      "segment": "step2_context"
+    },
+    {
+      "word": "air",
+      "start": 8.917,
+      "end": 9.099,
+      "f0": 268,
+      "f1": 273,
+      "segment": "step2_context"
+    },
+    {
+      "word": "bersih",
+      "start": 9.099,
+      "end": 9.548,
+      "f0": 273,
+      "f1": 286,
+      "segment": "step2_context"
+    },
+    {
+      "word": "dan",
+      "start": 9.548,
+      "end": 9.706,
+      "f0": 286,
+      "f1": 291,
+      "segment": "step2_context"
+    },
+    {
+      "word": "memaksa",
+      "start": 9.706,
+      "end": 10.07,
+      "f0": 291,
+      "f1": 302,
+      "segment": "step2_context"
+    },
+    {
+      "word": "semua",
+      "start": 10.07,
+      "end": 10.374,
+      "f0": 302,
+      "f1": 311,
+      "segment": "step2_context"
+    },
+    {
+      "word": "kru",
+      "start": 10.374,
+      "end": 10.568,
+      "f0": 311,
+      "f1": 317,
+      "segment": "step2_context"
+    },
+    {
+      "word": "menegak",
+      "start": 10.568,
+      "end": 10.895,
+      "f0": 317,
+      "f1": 327,
+      "segment": "step2_context"
+    },
+    {
+      "word": "rum",
+      "start": 10.895,
+      "end": 11.272,
+      "f0": 327,
+      "f1": 338,
+      "segment": "step2_context"
+    },
+    {
+      "word": "Juru",
+      "start": 11.412,
+      "end": 11.623,
+      "f0": 342,
+      "f1": 349,
+      "segment": "step3_mockery"
+    },
+    {
+      "word": "mudi",
+      "start": 11.623,
+      "end": 11.877,
+      "f0": 349,
+      "f1": 356,
+      "segment": "step3_mockery"
+    },
+    {
+      "word": "langsung",
+      "start": 11.877,
+      "end": 12.205,
+      "f0": 356,
+      "f1": 366,
+      "segment": "step3_mockery"
+    },
+    {
+      "word": "tertawa",
+      "start": 12.205,
+      "end": 12.557,
+      "f0": 366,
+      "f1": 377,
+      "segment": "step3_mockery"
+    },
+    {
+      "word": "mengejek",
+      "start": 12.557,
+      "end": 13.212,
+      "f0": 377,
+      "f1": 396,
+      "segment": "step3_mockery"
+    },
+    {
+      "word": "Kapten",
+      "start": 14.024,
+      "end": 14.449,
+      "f0": 421,
+      "f1": 433,
+      "segment": "step3_mockery"
+    },
+    {
+      "word": "gila",
+      "start": 14.449,
+      "end": 14.947,
+      "f0": 433,
+      "f1": 448,
+      "segment": "step3_mockery"
+    },
+    {
+      "word": "Minum",
+      "start": 15.759,
+      "end": 16.026,
+      "f0": 473,
+      "f1": 481,
+      "segment": "step3_mockery"
+    },
+    {
+      "word": "alkohol",
+      "start": 16.026,
+      "end": 16.427,
+      "f0": 481,
+      "f1": 493,
+      "segment": "step3_mockery"
+    },
+    {
+      "word": "di",
+      "start": 16.427,
+      "end": 16.512,
+      "f0": 493,
+      "f1": 495,
+      "segment": "step3_mockery"
+    },
+    {
+      "word": "bawah",
+      "start": 16.512,
+      "end": 16.73,
+      "f0": 495,
+      "f1": 502,
+      "segment": "step3_mockery"
+    },
+    {
+      "word": "terik",
+      "start": 16.73,
+      "end": 16.888,
+      "f0": 502,
+      "f1": 507,
+      "segment": "step3_mockery"
+    },
+    {
+      "word": "matahari",
+      "start": 16.888,
+      "end": 17.337,
+      "f0": 507,
+      "f1": 520,
+      "segment": "step3_mockery"
+    },
+    {
+      "word": "cuma",
+      "start": 17.337,
+      "end": 17.556,
+      "f0": 520,
+      "f1": 527,
+      "segment": "step3_mockery"
+    },
+    {
+      "word": "bikin",
+      "start": 17.556,
+      "end": 17.774,
+      "f0": 527,
+      "f1": 533,
+      "segment": "step3_mockery"
+    },
+    {
+      "word": "kita",
+      "start": 17.774,
+      "end": 17.956,
+      "f0": 533,
+      "f1": 539,
+      "segment": "step3_mockery"
+    },
+    {
+      "word": "pingsan",
+      "start": 17.956,
+      "end": 18.502,
+      "f0": 539,
+      "f1": 555,
+      "segment": "step3_mockery"
+    },
+    {
+      "word": "Kapten",
+      "start": 18.642,
+      "end": 18.958,
+      "f0": 559,
+      "f1": 569,
+      "segment": "step4_reply"
+    },
+    {
+      "word": "hanya",
+      "start": 18.958,
+      "end": 19.189,
+      "f0": 569,
+      "f1": 576,
+      "segment": "step4_reply"
+    },
+    {
+      "word": "tersenyum",
+      "start": 19.189,
+      "end": 19.613,
+      "f0": 576,
+      "f1": 588,
+      "segment": "step4_reply"
+    },
+    {
+      "word": "dingin",
+      "start": 19.613,
+      "end": 20.111,
+      "f0": 588,
+      "f1": 603,
+      "segment": "step4_reply"
+    },
+    {
+      "word": "Tertawalah",
+      "start": 20.923,
+      "end": 21.408,
+      "f0": 628,
+      "f1": 642,
+      "segment": "step4_reply"
+    },
+    {
+      "word": "sekarang",
+      "start": 21.408,
+      "end": 21.966,
+      "f0": 642,
+      "f1": 659,
+      "segment": "step4_reply"
+    },
+    {
+      "word": "asal",
+      "start": 22.221,
+      "end": 22.512,
+      "f0": 667,
+      "f1": 675,
+      "segment": "step4_reply"
+    },
+    {
+      "word": "jangan",
+      "start": 22.512,
+      "end": 22.779,
+      "f0": 675,
+      "f1": 683,
+      "segment": "step4_reply"
+    },
+    {
+      "word": "menangis",
+      "start": 22.779,
+      "end": 23.107,
+      "f0": 683,
+      "f1": 693,
+      "segment": "step4_reply"
+    },
+    {
+      "word": "nanti",
+      "start": 23.107,
+      "end": 23.617,
+      "f0": 693,
+      "f1": 709,
+      "segment": "step4_reply"
+    },
+    {
+      "word": "Ia",
+      "start": 24.43,
+      "end": 24.636,
+      "f0": 733,
+      "f1": 739,
+      "segment": "step4_reply"
+    },
+    {
+      "word": "lalu",
+      "start": 24.636,
+      "end": 24.842,
+      "f0": 739,
+      "f1": 745,
+      "segment": "step4_reply"
+    },
+    {
+      "word": "menenggak",
+      "start": 24.842,
+      "end": 25.146,
+      "f0": 745,
+      "f1": 754,
+      "segment": "step4_reply"
+    },
+    {
+      "word": "gelas",
+      "start": 25.146,
+      "end": 25.376,
+      "f0": 754,
+      "f1": 761,
+      "segment": "step4_reply"
+    },
+    {
+      "word": "kedua",
+      "start": 25.376,
+      "end": 25.668,
+      "f0": 761,
+      "f1": 770,
+      "segment": "step4_reply"
+    },
+    {
+      "word": "tanpa",
+      "start": 25.668,
+      "end": 25.923,
+      "f0": 770,
+      "f1": 778,
+      "segment": "step4_reply"
+    },
+    {
+      "word": "ragu",
+      "start": 25.923,
+      "end": 26.384,
+      "f0": 778,
+      "f1": 792,
+      "segment": "step4_reply"
+    },
+    {
+      "word": "Tiga",
+      "start": 26.544,
+      "end": 26.726,
+      "f0": 796,
+      "f1": 802,
+      "segment": "step5_ticking"
+    },
+    {
+      "word": "hari",
+      "start": 26.726,
+      "end": 26.896,
+      "f0": 802,
+      "f1": 807,
+      "segment": "step5_ticking"
+    },
+    {
+      "word": "berlalu",
+      "start": 26.896,
+      "end": 27.515,
+      "f0": 807,
+      "f1": 825,
+      "segment": "step5_ticking"
+    },
+    {
+      "word": "pengejek",
+      "start": 27.782,
+      "end": 28.219,
+      "f0": 833,
+      "f1": 847,
+      "segment": "step5_ticking"
+    },
+    {
+      "word": "tampak",
+      "start": 28.219,
+      "end": 28.51,
+      "f0": 847,
+      "f1": 855,
+      "segment": "step5_ticking"
+    },
+    {
+      "word": "benar",
+      "start": 28.51,
+      "end": 28.971,
+      "f0": 855,
+      "f1": 869,
+      "segment": "step5_ticking"
+    },
+    {
+      "word": "Kapten",
+      "start": 29.794,
+      "end": 30.122,
+      "f0": 894,
+      "f1": 904,
+      "segment": "step5_ticking"
+    },
+    {
+      "word": "sempoyongan",
+      "start": 30.122,
+      "end": 30.62,
+      "f0": 904,
+      "f1": 919,
+      "segment": "step5_ticking"
+    },
+    {
+      "word": "di",
+      "start": 30.62,
+      "end": 30.693,
+      "f0": 919,
+      "f1": 921,
+      "segment": "step5_ticking"
+    },
+    {
+      "word": "pagar",
+      "start": 30.693,
+      "end": 30.96,
+      "f0": 921,
+      "f1": 929,
+      "segment": "step5_ticking"
+    },
+    {
+      "word": "kayu",
+      "start": 30.96,
+      "end": 31.457,
+      "f0": 929,
+      "f1": 944,
+      "segment": "step5_ticking"
+    },
+    {
+      "word": "sementara",
+      "start": 31.748,
+      "end": 32.185,
+      "f0": 952,
+      "f1": 966,
+      "segment": "step5_ticking"
+    },
+    {
+      "word": "kru",
+      "start": 32.185,
+      "end": 32.367,
+      "f0": 966,
+      "f1": 971,
+      "segment": "step5_ticking"
+    },
+    {
+      "word": "peminum",
+      "start": 32.367,
+      "end": 32.659,
+      "f0": 971,
+      "f1": 980,
+      "segment": "step5_ticking"
+    },
+    {
+      "word": "air",
+      "start": 32.659,
+      "end": 32.853,
+      "f0": 980,
+      "f1": 986,
+      "segment": "step5_ticking"
+    },
+    {
+      "word": "tawar",
+      "start": 32.853,
+      "end": 33.193,
+      "f0": 986,
+      "f1": 996,
+      "segment": "step5_ticking"
+    },
+    {
+      "word": "masih",
+      "start": 33.193,
+      "end": 33.472,
+      "f0": 996,
+      "f1": 1004,
+      "segment": "step5_ticking"
+    },
+    {
+      "word": "terlihat",
+      "start": 33.472,
+      "end": 33.824,
+      "f0": 1004,
+      "f1": 1015,
+      "segment": "step5_ticking"
+    },
+    {
+      "word": "bugar",
+      "start": 33.824,
+      "end": 34.345,
+      "f0": 1015,
+      "f1": 1030,
+      "segment": "step5_ticking"
+    },
+    {
+      "word": "Namun",
+      "start": 34.525,
+      "end": 34.784,
+      "f0": 1036,
+      "f1": 1044,
+      "segment": "step6_disaster"
+    },
+    {
+      "word": "di",
+      "start": 34.784,
+      "end": 34.869,
+      "f0": 1044,
+      "f1": 1046,
+      "segment": "step6_disaster"
+    },
+    {
+      "word": "hari",
+      "start": 34.869,
+      "end": 35.014,
+      "f0": 1046,
+      "f1": 1050,
+      "segment": "step6_disaster"
+    },
+    {
+      "word": "ketujuh",
+      "start": 35.014,
+      "end": 35.633,
+      "f0": 1050,
+      "f1": 1069,
+      "segment": "step6_disaster"
+    },
+    {
+      "word": "bencana",
+      "start": 35.864,
+      "end": 36.24,
+      "f0": 1076,
+      "f1": 1087,
+      "segment": "step6_disaster"
+    },
+    {
+      "word": "meledak",
+      "start": 36.24,
+      "end": 36.81,
+      "f0": 1087,
+      "f1": 1104,
+      "segment": "step6_disaster"
+    },
+    {
+      "word": "Satu",
+      "start": 37.622,
+      "end": 37.974,
+      "f0": 1129,
+      "f1": 1139,
+      "segment": "step6_disaster"
+    },
+    {
+      "word": "per",
+      "start": 37.974,
+      "end": 38.083,
+      "f0": 1139,
+      "f1": 1142,
+      "segment": "step6_disaster"
+    },
+    {
+      "word": "satu",
+      "start": 38.083,
+      "end": 38.374,
+      "f0": 1142,
+      "f1": 1151,
+      "segment": "step6_disaster"
+    },
+    {
+      "word": "peminum",
+      "start": 38.374,
+      "end": 38.702,
+      "f0": 1151,
+      "f1": 1161,
+      "segment": "step6_disaster"
+    },
+    {
+      "word": "air",
+      "start": 38.702,
+      "end": 38.92,
+      "f0": 1161,
+      "f1": 1168,
+      "segment": "step6_disaster"
+    },
+    {
+      "word": "ambruk",
+      "start": 38.92,
+      "end": 39.26,
+      "f0": 1168,
+      "f1": 1178,
+      "segment": "step6_disaster"
+    },
+    {
+      "word": "memegangi",
+      "start": 39.26,
+      "end": 39.649,
+      "f0": 1178,
+      "f1": 1189,
+      "segment": "step6_disaster"
+    },
+    {
+      "word": "perut",
+      "start": 39.649,
+      "end": 40.098,
+      "f0": 1189,
+      "f1": 1203,
+      "segment": "step6_disaster"
+    },
+    {
+      "word": "Wajah",
+      "start": 40.911,
+      "end": 41.238,
+      "f0": 1227,
+      "f1": 1237,
+      "segment": "step6_disaster"
+    },
+    {
+      "word": "pucat",
+      "start": 41.238,
+      "end": 41.772,
+      "f0": 1237,
+      "f1": 1253,
+      "segment": "step6_disaster"
+    },
+    {
+      "word": "tubuh",
+      "start": 41.979,
+      "end": 42.221,
+      "f0": 1259,
+      "f1": 1267,
+      "segment": "step6_disaster"
+    },
+    {
+      "word": "lemas",
+      "start": 42.221,
+      "end": 42.719,
+      "f0": 1267,
+      "f1": 1282,
+      "segment": "step6_disaster"
+    },
+    {
+      "word": "bahkan",
+      "start": 42.962,
+      "end": 43.314,
+      "f0": 1289,
+      "f1": 1299,
+      "segment": "step6_disaster"
+    },
+    {
+      "word": "pendekar",
+      "start": 43.314,
+      "end": 43.653,
+      "f0": 1299,
+      "f1": 1310,
+      "segment": "step6_disaster"
+    },
+    {
+      "word": "tak",
+      "start": 43.653,
+      "end": 43.799,
+      "f0": 1310,
+      "f1": 1314,
+      "segment": "step6_disaster"
+    },
+    {
+      "word": "kuat",
+      "start": 43.799,
+      "end": 43.981,
+      "f0": 1314,
+      "f1": 1319,
+      "segment": "step6_disaster"
+    },
+    {
+      "word": "mengangkat",
+      "start": 43.981,
+      "end": 44.297,
+      "f0": 1319,
+      "f1": 1329,
+      "segment": "step6_disaster"
+    },
+    {
+      "word": "pedangnya",
+      "start": 44.297,
+      "end": 44.879,
+      "f0": 1329,
+      "f1": 1346,
+      "segment": "step6_disaster"
+    },
+    {
+      "word": "Ternyata",
+      "start": 45.039,
+      "end": 45.341,
+      "f0": 1351,
+      "f1": 1360,
+      "segment": "step7_science"
+    },
+    {
+      "word": "air",
+      "start": 45.341,
+      "end": 45.523,
+      "f0": 1360,
+      "f1": 1366,
+      "segment": "step7_science"
+    },
+    {
+      "word": "tawar",
+      "start": 45.523,
+      "end": 45.85,
+      "f0": 1366,
+      "f1": 1376,
+      "segment": "step7_science"
+    },
+    {
+      "word": "dalam",
+      "start": 45.85,
+      "end": 46.093,
+      "f0": 1376,
+      "f1": 1383,
+      "segment": "step7_science"
+    },
+    {
+      "word": "tong",
+      "start": 46.093,
+      "end": 46.239,
+      "f0": 1383,
+      "f1": 1387,
+      "segment": "step7_science"
+    },
+    {
+      "word": "kayu",
+      "start": 46.239,
+      "end": 46.542,
+      "f0": 1387,
+      "f1": 1396,
+      "segment": "step7_science"
+    },
+    {
+      "word": "jadi",
+      "start": 46.542,
+      "end": 46.76,
+      "f0": 1396,
+      "f1": 1403,
+      "segment": "step7_science"
+    },
+    {
+      "word": "sarang",
+      "start": 46.76,
+      "end": 46.991,
+      "f0": 1403,
+      "f1": 1410,
+      "segment": "step7_science"
+    },
+    {
+      "word": "bakteri",
+      "start": 46.991,
+      "end": 47.416,
+      "f0": 1410,
+      "f1": 1422,
+      "segment": "step7_science"
+    },
+    {
+      "word": "mematikan",
+      "start": 47.416,
+      "end": 47.913,
+      "f0": 1422,
+      "f1": 1437,
+      "segment": "step7_science"
+    },
+    {
+      "word": "dalam",
+      "start": 47.913,
+      "end": 48.132,
+      "f0": 1437,
+      "f1": 1444,
+      "segment": "step7_science"
+    },
+    {
+      "word": "tujuh",
+      "start": 48.132,
+      "end": 48.423,
+      "f0": 1444,
+      "f1": 1453,
+      "segment": "step7_science"
+    },
+    {
+      "word": "puluh",
+      "start": 48.423,
+      "end": 48.617,
+      "f0": 1453,
+      "f1": 1459,
+      "segment": "step7_science"
+    },
+    {
+      "word": "dua",
+      "start": 48.617,
+      "end": 48.799,
+      "f0": 1459,
+      "f1": 1464,
+      "segment": "step7_science"
+    },
+    {
+      "word": "jam",
+      "start": 48.799,
+      "end": 49.224,
+      "f0": 1464,
+      "f1": 1477,
+      "segment": "step7_science"
+    },
+    {
+      "word": "Kadar",
+      "start": 50.047,
+      "end": 50.29,
+      "f0": 1501,
+      "f1": 1509,
+      "segment": "step7_science"
+    },
+    {
+      "word": "alkohol",
+      "start": 50.29,
+      "end": 50.727,
+      "f0": 1509,
+      "f1": 1522,
+      "segment": "step7_science"
+    },
+    {
+      "word": "rum",
+      "start": 50.727,
+      "end": 50.884,
+      "f0": 1522,
+      "f1": 1527,
+      "segment": "step7_science"
+    },
+    {
+      "word": "empat",
+      "start": 50.884,
+      "end": 51.079,
+      "f0": 1527,
+      "f1": 1532,
+      "segment": "step7_science"
+    },
+    {
+      "word": "puluh",
+      "start": 51.079,
+      "end": 51.224,
+      "f0": 1532,
+      "f1": 1537,
+      "segment": "step7_science"
+    },
+    {
+      "word": "persen",
+      "start": 51.224,
+      "end": 51.503,
+      "f0": 1537,
+      "f1": 1545,
+      "segment": "step7_science"
+    },
+    {
+      "word": "membunuh",
+      "start": 51.503,
+      "end": 51.795,
+      "f0": 1545,
+      "f1": 1554,
+      "segment": "step7_science"
+    },
+    {
+      "word": "kuman",
+      "start": 51.795,
+      "end": 52.256,
+      "f0": 1554,
+      "f1": 1568,
+      "segment": "step7_science"
+    },
+    {
+      "word": "persis",
+      "start": 52.547,
+      "end": 52.863,
+      "f0": 1576,
+      "f1": 1586,
+      "segment": "step7_science"
+    },
+    {
+      "word": "botol",
+      "start": 52.863,
+      "end": 53.093,
+      "f0": 1586,
+      "f1": 1593,
+      "segment": "step7_science"
+    },
+    {
+      "word": "kotor",
+      "start": 53.093,
+      "end": 53.409,
+      "f0": 1593,
+      "f1": 1602,
+      "segment": "step7_science"
+    },
+    {
+      "word": "di",
+      "start": 53.409,
+      "end": 53.506,
+      "f0": 1602,
+      "f1": 1605,
+      "segment": "step7_science"
+    },
+    {
+      "word": "bagasi",
+      "start": 53.506,
+      "end": 53.821,
+      "f0": 1605,
+      "f1": 1615,
+      "segment": "step7_science"
+    },
+    {
+      "word": "mobil",
+      "start": 53.821,
+      "end": 54.04,
+      "f0": 1615,
+      "f1": 1621,
+      "segment": "step7_science"
+    },
+    {
+      "word": "panas",
+      "start": 54.04,
+      "end": 54.404,
+      "f0": 1621,
+      "f1": 1632,
+      "segment": "step7_science"
+    },
+    {
+      "word": "yang",
+      "start": 54.404,
+      "end": 54.513,
+      "f0": 1632,
+      "f1": 1635,
+      "segment": "step7_science"
+    },
+    {
+      "word": "hanya",
+      "start": 54.513,
+      "end": 54.707,
+      "f0": 1635,
+      "f1": 1641,
+      "segment": "step7_science"
+    },
+    {
+      "word": "steril",
+      "start": 54.707,
+      "end": 55.059,
+      "f0": 1641,
+      "f1": 1652,
+      "segment": "step7_science"
+    },
+    {
+      "word": "oleh",
+      "start": 55.059,
+      "end": 55.205,
+      "f0": 1652,
+      "f1": 1656,
+      "segment": "step7_science"
+    },
+    {
+      "word": "alkohol",
+      "start": 55.205,
+      "end": 55.787,
+      "f0": 1656,
+      "f1": 1674,
+      "segment": "step7_science"
+    },
+    {
+      "word": "Hanya",
+      "start": 55.927,
+      "end": 56.128,
+      "f0": 1678,
+      "f1": 1684,
+      "segment": "step8_loop"
+    },
+    {
+      "word": "Kapten",
+      "start": 56.128,
+      "end": 56.468,
+      "f0": 1684,
+      "f1": 1694,
+      "segment": "step8_loop"
+    },
+    {
+      "word": "yang",
+      "start": 56.468,
+      "end": 56.577,
+      "f0": 1694,
+      "f1": 1697,
+      "segment": "step8_loop"
+    },
+    {
+      "word": "tetap",
+      "start": 56.577,
+      "end": 56.795,
+      "f0": 1697,
+      "f1": 1704,
+      "segment": "step8_loop"
+    },
+    {
+      "word": "berdiri",
+      "start": 56.795,
+      "end": 57.111,
+      "f0": 1704,
+      "f1": 1713,
+      "segment": "step8_loop"
+    },
+    {
+      "word": "selamat",
+      "start": 57.111,
+      "end": 57.681,
+      "f0": 1713,
+      "f1": 1730,
+      "segment": "step8_loop"
+    },
+    {
+      "word": "itulah",
+      "start": 57.924,
+      "end": 58.239,
+      "f0": 1738,
+      "f1": 1747,
+      "segment": "step8_loop"
+    },
+    {
+      "word": "sebabnya",
+      "start": 58.239,
+      "end": 58.628,
+      "f0": 1747,
+      "f1": 1759,
+      "segment": "step8_loop"
+    },
+    {
+      "word": "sore",
+      "start": 58.628,
+      "end": 58.822,
+      "f0": 1759,
+      "f1": 1765,
+      "segment": "step8_loop"
+    },
+    {
+      "word": "ini",
+      "start": 58.822,
+      "end": 59.247,
+      "f0": 1765,
+      "f1": 1777,
+      "segment": "step8_loop"
+    }
+  ]
+}

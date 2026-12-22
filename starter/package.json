@@ -5,9 +5,11 @@
   "scripts": {
     "studio": "remotion studio src/index.ts",
     "render": "remotion render src/index.ts Hook out/hook.mp4",
+    "render-60s": "remotion render src/index.ts Short60 out/short_60s.mp4",
     "preview": "remotion render src/index.ts Hook out/hook_half.mp4 --scale=0.5",
     "collisions": "tsx checks/collisions.ts",
     "contacts": "tsx checks/rig_contacts.ts",
+    "check-60s": "tsx checks/check_60s.ts",
     "export-direction": "tsx scripts/export_direction.ts"
   },
   "dependencies": {
